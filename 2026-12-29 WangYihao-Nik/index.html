@@ -1,0 +1,1 @@
+<!doctype html><script type=module>let w=new Worker(URL.createObjectURL(new Blob([await new Response((await fetch("d")).body.pipeThrough(new DecompressionStream("deflate"))).blob()],{type:"text/javascript"})));w.onmessage=e=>document.body.appendChild(document.createElement("xmp")).textContent=e.data;w.postMessage(await(await fetch("p")).arrayBuffer())</script>
